@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luck of Legends</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1813;
+      --muted: #7a7060;
+      --accent: #a07830;
+      --rule: #e2ddd4;
+      --surface: #f7f4ee;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: 'DM Sans', system-ui, sans-serif;
+      font-weight: 300;
+      line-height: 1.5;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    nav {
+      padding: 20px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .nav-logo {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--fg); }
+
+    .hero {
+      padding: 80px 32px 60px;
+      max-width: 760px;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2.2rem, 6vw, 3.8rem);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .hero-body {
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 520px;
+      line-height: 1.6;
+    }
+
+    .projects {
+      padding: 0 32px 80px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2px;
+      max-width: 1100px;
+    }
+
+    .project-card {
+      background: var(--surface);
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      border: 1px solid var(--rule);
+      transition: background 0.15s;
+    }
+
+    .project-card:hover { background: #f0ece2; }
+
+    .project-tag {
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .project-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .project-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.55;
+      flex: 1;
+    }
+
+    .project-link {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .project-link::after { content: '→'; }
+
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 24px 32px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    @media (max-width: 600px) {
+      nav { padding: 16px 20px; }
+      .nav-links { gap: 16px; font-size: 0.72rem; }
+      .hero { padding: 48px 20px 40px; }
+      .projects { padding: 0 20px 60px; }
+      footer { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo">Luck of Legends</div>
+    <div class="nav-links">
+      <a href="/lol/">Classes</a>
+      <a href="/dtf/">DTF</a>
+      <a href="/storiesrpg/">Stories RPG</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-eyebrow">Michael Low · Creative Projects</div>
+    <h1 class="hero-title">Play more.<br><em>Make more.</em></h1>
+    <p class="hero-body">Luck of Legends runs tabletop RPG classes for kids, a fashion account about joy and self-expression, and a family storytelling podcast. Three projects, one throughline.</p>
+  </div>
+
+  <div class="projects">
+    <a class="project-card" href="/lol/">
+      <div class="project-tag">Classes</div>
+      <div class="project-name">Luck of Legends</div>
+      <p class="project-desc">Tabletop RPG classes for kids aged 8-14. Learning storytelling, creativity, and collaboration through play.</p>
+      <span class="project-link">luckoflegends.com</span>
+    </a>
+
+    <a class="project-card" href="/dtf/">
+      <div class="project-tag">Fashion</div>
+      <div class="project-name">DadThrowsFits</div>
+      <p class="project-desc">A fashion Instagram and TikTok about playing dress up to find joy through style. Inclusive, playful, experimental - for everyone.</p>
+      <span class="project-link">@dadthrowsfits</span>
+    </a>
+
+    <a class="project-card" href="/storiesrpg/">
+      <div class="project-tag">Podcast</div>
+      <div class="project-name">Stories RPG</div>
+      <p class="project-desc">An actual play RPG podcast for families. Designed to onboard kids into using RPGs for storytelling.</p>
+      <span class="project-link">storiesrpg.com</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>© 2026 Michael Low</span>
+    <span>michael@luckoflegends.com</span>
+  </footer>
+
+</body>
+</html>

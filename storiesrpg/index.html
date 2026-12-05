@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stories RPG</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1813;
+      --muted: #7a7060;
+      --accent: #a07830;
+      --rule: #e2ddd4;
+      --surface: #f7f4ee;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: 'DM Sans', system-ui, sans-serif;
+      font-weight: 300;
+      line-height: 1.5;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    nav {
+      padding: 20px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .nav-logo {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--fg); }
+
+    .hero {
+      padding: 80px 32px 60px;
+      max-width: 760px;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2.2rem, 6vw, 3.8rem);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    .hero-title em { font-style: italic; color: var(--accent); }
+
+    .hero-body {
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 560px;
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
+
+    .cta-row {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .cta {
+      display: inline-block;
+      padding: 10px 20px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+    }
+
+    .cta:hover { background: var(--accent); color: white; }
+
+    .section {
+      padding: 48px 32px;
+      border-top: 1px solid var(--rule);
+      max-width: 900px;
+    }
+
+    .section-label {
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+
+    .worlds-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2px;
+    }
+
+    .world-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      padding: 20px 24px;
+    }
+
+    .world-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .world-desc {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .listen-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .listen-link {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      padding: 8px 16px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .listen-link:hover { color: var(--fg); }
+
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 24px 32px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    @media (max-width: 600px) {
+      nav, .hero, .section, footer { padding-left: 20px; padding-right: 20px; }
+      .hero { padding-top: 48px; padding-bottom: 40px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo"><a href="/">Luck of Legends</a></div>
+    <div class="nav-links">
+      <a href="/lol/">Classes</a>
+      <a href="/dtf/">DTF</a>
+      <a href="/storiesrpg/">Stories RPG</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-eyebrow">Podcast · Play-at-home RPG</div>
+    <h1 class="hero-title">Amazing tales,<br><em>told together.</em></h1>
+    <p class="hero-body">StoriesRPG is the play-at-home, listen-and-learn game that helps people of all ages tell amazing tales together. Each season, we explore a new world, create characters, and go on epic adventures - with play-to-learn games, coloring books, and choose-your-own-adventure stories to help listeners fall in love with writing. Created by Michael Low and Daniel Hinds.</p>
+    <div class="cta-row">
+      <a class="cta" href="https://podcasts.apple.com/us/podcast/stories-rpg/id1669109272" target="_blank">Apple Podcasts</a>
+      <a class="cta" href="https://www.audible.com.au/podcast/Stories-RPG/B0BTTM44CL" target="_blank">Audible</a>
+      <a class="cta" href="https://open.spotify.com" target="_blank">Spotify</a>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Story worlds</div>
+    <div class="worlds-grid">
+      <div class="world-card">
+        <div class="world-name">Transdimensional High</div>
+        <p class="world-desc">A school where every hallway leads somewhere unexpected.</p>
+      </div>
+      <div class="world-card">
+        <div class="world-name">Gigacity Guardians</div>
+        <p class="world-desc">Young heroes protecting a city that never stops growing.</p>
+      </div>
+      <div class="world-card">
+        <div class="world-name">Punk Pantheons</div>
+        <p class="world-desc">Gods, myths, and a world that needs new stories.</p>
+      </div>
+      <div class="world-card">
+        <div class="world-name">Luna Uni</div>
+        <p class="world-desc">College on the moon. The problems are very human.</p>
+      </div>
+      <div class="world-card">
+        <div class="world-name">Partnerz in Grime</div>
+        <p class="world-desc">A detective duo in a city full of mysteries.</p>
+      </div>
+      <div class="world-card">
+        <div class="world-name">Starsworn</div>
+        <p class="world-desc">An oath made to the stars. What happens when you break it?</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Listen on</div>
+    <div class="listen-links">
+      <a class="listen-link" href="https://podcasts.apple.com/us/podcast/stories-rpg/id1669109272" target="_blank">Apple Podcasts</a>
+      <a class="listen-link" href="https://www.audible.com.au/podcast/Stories-RPG/B0BTTM44CL" target="_blank">Audible</a>
+      <a class="listen-link" href="https://open.spotify.com" target="_blank">Spotify</a>
+      <a class="listen-link" href="https://music.youtube.com" target="_blank">YouTube Music</a>
+    </div>
+  </div>
+
+  <footer>
+    <span><a href="/">Luck of Legends</a></span>
+    <span>michael@luckoflegends.com</span>
+  </footer>
+
+</body>
+</html>
